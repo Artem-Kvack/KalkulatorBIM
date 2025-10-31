@@ -1,0 +1,69 @@
+* {
+    margin: 0;
+}
+:root {
+    --baner-color: #4A6572;
+    --panel-lewy-color: #88B04B;
+    --panel-prawy-color: #F0F8EA;
+    --stopka-color: #4A6572;
+    --hover-color: #00A896;
+}
+.baner {
+    background-color: var(--baner-color);
+    height: 50px;
+    font-family: Arial;
+    text-align: center;
+}
+.panel-lewy {
+    background-color: var(--panel-lewy-color);
+    height: 600px;
+    width: 25%;
+     float: left;
+}
+.panel-prawy {
+    background-color: var(--panel-prawy-color);
+    height: 600px;
+    width: 75%;
+   float: right;
+      align-items: center;
+    display: flex;
+    flex-direction: column;
+    
+    text-align: center;
+}
+.center {
+    width: 250px;
+}
+
+input {
+    width: 150px;
+
+    border: 1px solid;
+    margin-bottom: 10px;
+}
+.stopka {
+    background-color: var(--stopka-color);
+    font-family: Arial;
+    text-align: right;
+}
+table {
+     margin: 30px;
+    width: 80%;
+    height: 50%;
+    border: 1px solid;
+   
+    
+}
+th, td {
+    border: 1px solid;
+    
+}
+th {
+    
+    background-color: var(--panel-lewy-color);
+}
+td:hover {
+    background-color: var(--hover-color);
+    color: white;
+    
+}
